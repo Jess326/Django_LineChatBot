@@ -22,11 +22,10 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 # SECURITY WARNING: keep the secret key used in production secret!
 
-LINE_CHANNEL_ACCESS_TOKEN = '5RbVq7ATnHK8R2hGvYJIlqUofXwiRD//aSGR42/pTDuIrv+sJwFCtaLr1KCGXWEzecG9Bkh0JM18RD04r2WJx6fvxVKqkEp5gyiB3XlEFgXpZBeKKjWIag8ezFo/j0L/MkIdYnOf9MJXfxyVkChqhwdB04t89/1O/w1cDnyilFU='
+LINE_CHANNEL_ACCESS_TOKEN = 'your-token-here'
+LINE_CHANNEL_SECRET = 'your-token-here'
 
-LINE_CHANNEL_SECRET = '38f6110c9efc9eb848330f8c60c1b115'
-
-SECRET_KEY = 'django-insecure-fz09n=cswt=2d)(e4p@qiua2w3ne=_ncdlb2al)v%joe&60_5e'
+SECRET_KEY = 'your-token-here'
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
